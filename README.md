@@ -14,7 +14,7 @@ Heart disease is a leading cause of mortality globally. This project leverages c
 
 ## 📊 Dataset
 
-The model is trained on the **UCI Heart Disease Dataset**, which contains 14 key health attributes, including:
+The model is trained on the **heart(1).csv**, which contains 14 key health attributes, including:
 
 * `age`, `sex`, `cp` (chest pain type)
 * `trestbps` (resting blood pressure)
